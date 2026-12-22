@@ -1,6 +1,4 @@
-## Hi there 👋
-
-<--
+## Hi 👋
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
@@ -14,4 +12,4 @@
 -   My pet's name is Daisy 🌼 and she's the cutest golden retriever 🦮
 -   My favorite cartoon show is Bob's Burgers 🍔
 -   Hobbies: reading, hiking, building skills 
--->
+
